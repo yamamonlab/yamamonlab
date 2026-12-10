@@ -26,10 +26,12 @@ Turning AI from a mere tool into practical workflows, hands-on experiences, and 
 
 | Repository | Focus | Description |
 |---|---|---|
+| **[cf-deploy-harness](https://github.com/yamamonlab/cf-deploy-harness)** | DevOps / Cloudflare | Zero-dependency Node.js guardrailed deployment harness for Cloudflare Workers Free & Access (124 tests, 99%+ coverage). |
 | **[html-visualizer](https://github.com/yamamonlab/html-visualizer)** | AI Skill | Turns long documents into a single-page structured HTML overview without dropping details. |
 | **[slide-design-kit](https://github.com/yamamonlab/slide-design-kit)** | Design System | 6 slide design systems & 5 sample decks with guides for Claude, PowerPoint, and Google Slides. |
 | **[biz-terrace-ai-skills](https://github.com/yamamonlab/biz-terrace-ai-skills)** | AI Skills | Portable AI Skills built for Biz-Terrace.ai (event thumbnail design & community workflows). |
 | **[code-film-styles-ja](https://github.com/yamamonlab/code-film-styles-ja)** | Code-Driven Video | Gallery & demos of animations generated purely via HTML/code without video models ([Demo](https://yamamonlab.github.io/code-film-styles-ja/)). |
+| **[meet-danmaku](https://github.com/yamamonlab/meet-danmaku)** | Chrome Extension | Real-time Niconico-style scrolling "danmaku" comment overlay for Google Meet (Manifest V3, TypeScript + Vite). |
 | **[biz-terrace-ai-materials](https://github.com/yamamonlab/biz-terrace-ai-materials)** | Open Materials | Open workshop decks and cheat sheets from Biz-Terrace.ai (CC BY-NC 4.0). |
 
 ---
