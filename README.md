@@ -1,6 +1,6 @@
 # Hi, I'm Itsuki Yamakado (山門 樹) 👋
 
-**Producer / Head of AI Lab at NTT Solmare (seconded from NTT West)** — based in **Osaka, Japan**.  
+**Head of AI Lab & Producer (Enterprise AI & New Business)** — based in **Osaka, Japan**.  
 Turning AI from a mere tool into practical workflows, hands-on experiences, and vibrant local & enterprise communities.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yamakado--works.pages.dev-111827?style=flat-square)](https://yamakado-works.pages.dev)
@@ -12,10 +12,10 @@ Turning AI from a mere tool into practical workflows, hands-on experiences, and 
 
 ## What I Do
 
-- **Enterprise AI Adoption & Product Development:** Head of AI Lab & Producer at NTT Solmare (NTT West group), leading internal AI enablement and new AI-driven initiatives.
+- **Enterprise AI Adoption & Product Development:** Leading internal AI enablement and new AI-driven business initiatives.
 - **Cross-Enterprise & Kansai AI Community Building:**
   - Co-Representative, **[Biz-Terrace.ai](https://biz-terrace-ai.pages.dev/)** ([Luma](https://luma.com/biz-terrace-ai)) — Cross-enterprise AI practitioner community across Osaka, Tokyo, and online.
-  - Kansai HUB Director, **TOKIWA VALLEY** / Co-Representative, **[Kansai AI Campus](https://kansaiaicampus.connpass.com/)** — Official community at NTT West QUINTBRIDGE.
+  - Kansai HUB Director, **TOKIWA VALLEY** / Co-Representative, **[Kansai AI Campus](https://kansaiaicampus.connpass.com/)** — Active AI community based in Osaka (QUINTBRIDGE).
   - Co-Representative, **Kansai Enterprise Exchange (関西大企業交流会)** — 600+ cumulative participants across 20+ major enterprises.
   - AI Course Speaker & Collaborator, **[WEST-SEC](https://west-sec.connpass.com/)**.
 - **AI Agent Workflows & Open Tooling:** Designing portable AI Skills, code-driven media/slide pipelines, and open hands-on learning materials.
@@ -45,7 +45,7 @@ Turning AI from a mere tool into practical workflows, hands-on experiences, and 
 
 ## 日本語プロフィール
 
-大阪を拠点に、**NTTソルマーレ プロデューサー / AIラボ長**（NTT西日本より出向）として企業内AI推進・新規事業開発を担う一方、社外では **Biz-Terrace.ai 共同代表**、**TOKIWA VALLEY 関西HUB支部長**、**関西大企業交流会 共同代表** として、大企業越境・関西エリアのAIコミュニティ運営と実践型ハンズオンを行っています。
+大阪を拠点に、企業内の生成AI推進・新規事業開発を担う一方、社外では **Biz-Terrace.ai 共同代表**、**TOKIWA VALLEY 関西HUB支部長**、**関西大企業交流会 共同代表** として、大企業越境・関西エリアのAIコミュニティ運営と実践型ハンズオンを行っています。
 
 「AIを、人が使いたくなる体験へ変える」をテーマに、公開 AI Skill・教材・コード駆動の映像/スライド制作ツールの開発や、自治体・企業・学生ハッカソンでの講演・審査員・技術協力に取り組んでいます。
 
