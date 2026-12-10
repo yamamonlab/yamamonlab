@@ -26,6 +26,7 @@ Turning AI from a mere tool into practical workflows, hands-on experiences, and 
 
 | Repository | Focus | Description |
 |---|---|---|
+| **[zundamon-chat](https://github.com/yamamonlab/zundamon-chat)** | Local Voice AI | 100% local-first AITuber-style voice AI companion (Ollama + Whisper + VOICEVOX; React 19 / TypeScript / Tauri v2 / FastAPI). |
 | **[cf-deploy-harness](https://github.com/yamamonlab/cf-deploy-harness)** | DevOps / Cloudflare | Zero-dependency Node.js guardrailed deployment harness for Cloudflare Workers Free & Access (124 tests, 99%+ coverage). |
 | **[html-visualizer](https://github.com/yamamonlab/html-visualizer)** | AI Skill | Turns long documents into a single-page structured HTML overview without dropping details. |
 | **[slide-design-kit](https://github.com/yamamonlab/slide-design-kit)** | Design System | 6 slide design systems & 5 sample decks with guides for Claude, PowerPoint, and Google Slides. |
